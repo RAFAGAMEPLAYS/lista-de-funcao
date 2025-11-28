@@ -1,0 +1,29 @@
+<script>
+    /*
+    PROBLEMA: CONTAR VOGAIS
+    Desenvolva um programa que contenha uma função que receba uma string e retorne a quantidade de vogais que a string possui.
+    Por exemplo, se o usuário informar a palavra "Araquari", o programa deverá retornar o valor 5, pois a palavra possui 5 vogais.
+    *Para simplificar, não considere vogais acentuadas.
+    */
+
+    //ENTRADA
+    let palavra=prompt("infome uma palavra").toLowerCase();
+    let vogais="aeiou";
+
+    //PROCESSAMENTO
+    function receba(pal1){
+        let conta=0;
+       
+          for (let i = 0; i < pal1.length; i++) {
+            if (vogais.includes(pal1[i])) {
+                conta++;
+            }
+        }
+        return "tem "+conta+" vogais";
+    }
+
+
+    //SAÍDA
+    console.log(receba(palavra));
+
+</script>
